@@ -7,6 +7,30 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+
+Aplikasi ini merupakan aplikasi berbasis web yang dibuat menggunakan framework Laravel untuk membantu pengelolaan data pada sebuah perpustakaan.
+
+Aplikasi Perpustakaan bertujuan untuk membantu proses pengelolaan data perpustakaan secara terstruktur dan terkomputerisasi. Aplikasi ini nantinya dapat dikembangkan untuk mengelola data seperti buku, anggota, serta proses peminjaman dan pengembalian buku.
+
+Teknologi yang digunakan dalam pengembangan aplikasi ini adalah:
+- Laravel sebagai framework utama untuk membangun aplikasi web.
+- PHP sebagai bahasa pemrograman yang digunakan oleh Laravel.
+- PostgreSQL sebagai database untuk menyimpan data aplikasi.
+- Git untuk mengelola versi kode program.
+- GitHub sebagai tempat penyimpanan repository dan pengelolaan source code.
+- HTML, CSS, dan JavaScript yang digunakan dalam pembuatan dan pengembangan antarmuka aplikasi.
+
+Cara Menjalankan Project secara lokal
+Untuk menjalankan aplikasi secara lokal, pastikan PHP, Composer, dan PostgreSQL sudah terpasang dan PostgreSQL sedang berjalan.
+- Jalankan migration
+- Jalankan server laravel
+- Buka browser dan akses: http://127.0.0.1:8000 , Jika halaman Welcome Laravel muncul, berarti aplikasi berhasil dijalankan secara lokal.
+
+
+Penjelasan Singkat Model, View, dan Controller :
+- Model bertugas mengatur data dan berinteraksi dengan database, misalnya mengambil atau menyimpan data buku pada PostgreSQL. View bertugas menampilkan informasi kepada pengguna melalui halaman web, sedangkan Controller menjadi penghubung antara Model dan View serta mengatur alur proses ketika pengguna melakukan suatu permintaan.
+
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
