@@ -4,7 +4,22 @@
 
 @section('content')
     <h1>Daftar Anggota</h1>
+    <form action="{{ route('members.index') }}" method="GET">
 
+    <input
+        type="text"
+        name="search"
+        placeholder="Cari nama anggota..."
+        value="{{ request('search') }}"
+    >
+
+    <button type="submit">Cari</button>
+
+    @if(request('search'))
+        <a href="{{ route('members.index') }}">Reset</a>
+    @endif
+
+    </form>
     <table>
         <thead>
             <tr>
