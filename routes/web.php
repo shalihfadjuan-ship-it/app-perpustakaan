@@ -1,6 +1,7 @@
 
 <?php
 
+use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BookController;
 use App\Http\Controllers\CategoryController;
@@ -21,6 +22,8 @@ Route::post('/logout', [AuthController::class, 'logout'])
 // Protected Routes: Hanya pengguna yang sudah login
 Route::middleware(['auth'])->group(function () {
 
+    Route::get('/profil', [ProfileController::class, 'show'])
+        ->name('profile.show');
     // Redirect halaman utama ke daftar buku
     Route::get('/', function () {
         return redirect()->route('books.index');
@@ -38,6 +41,8 @@ Route::middleware(['auth'])->group(function () {
     // Pengembalian buku
     Route::put('/loans/{id}/kembalikan', [LoanController::class, 'kembalikan'])
         ->name('loans.kembalikan');
+    Route::put('/profil/password', [ProfileController::class, 'updatePassword'])
+        ->name('profile.password.update');
 
 
     // Protected Routes: Hanya admin yang sudah login
