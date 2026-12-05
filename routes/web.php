@@ -1,6 +1,7 @@
 
 <?php
 
+use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BookController;
@@ -25,15 +26,16 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/profil', [ProfileController::class, 'show'])
         ->name('profile.show');
     // Redirect halaman utama ke daftar buku
-    Route::get('/', function () {
-        return redirect()->route('books.index');
-    });
+    Route::get('/', [DashboardController::class, 'index'])
+        ->name('dashboard');
 
     // CRUD Buku
     Route::resource('books', BookController::class);
 
     // CRUD Anggota
     Route::resource('members', MemberController::class);
+    Route::get('/loans/report', [LoanController::class, 'report'])
+        ->name('loans.report');
 
     // CRUD Peminjaman
     Route::resource('loans', LoanController::class);
